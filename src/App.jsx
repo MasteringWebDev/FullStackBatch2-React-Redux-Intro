@@ -1,6 +1,8 @@
 import './App.css'
 import Child1 from './components/Child1'
 import Child2 from './components/Child2'
+import User from './components/User'
+import Products from './components/Products'
 import { useSelector } from 'react-redux'
 
 function App() {
@@ -14,6 +16,8 @@ function App() {
         <Child1 />
         <Child2 />
       </div>
+      <User />
+      <Products />
     </div>
   )
 }
